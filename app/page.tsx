@@ -1,101 +1,203 @@
-import Image from "next/image";
+import Link from "next/link";
+import Button from "./components/button";
 
 export default function Home() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <>
+      <section>
+        <div className="relative mx-auto max-w-3xl text-center">
+          <h1 className="bg-gradient-to-br from-text-primary to-text-secondary bg-clip-text text-4xl font-bold tracking-tight text-transparent md:text-6xl">
+            No more, movie name? <br /> music name?
+            <br /> meme name?
+            <br /> anime name?
+          </h1>
+          <p className="mt-12 text-lg font-medium text-zinc-400 md:text-xl">
+            🔍 **Found something cool?** We’ve got the deets. 🎥 Movies? 🎶
+            Music? 😂 Memes? ✨ Anime? <br />
+            We’ll name it faster than you can say, &quot;Wait, what&apos;s
+            that?&quot;
+            <br />
+            <br />
+            Your go-to tool for ID&apos;ing anything from Instagram reels to
+            random URLs.
+            <br />
+            <span className="text-primary font-bold">
+              Instant. Effortless. Vibe-checked. ✅
+            </span>
+          </p>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+          <div className="mt-10 flex flex-col items-center justify-center gap-y-8">
+            <div>
+              <Button>Join the waitlist</Button>
+            </div>
+            <div className="group">
+              <Link className="flex flex-col items-center gap-1" href="/#intro">
+                <p className="text-sm/6 text-zinc-400 duration-300 group-hover:text-zinc-100">
+                  Learn more
+                </p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="text-zinc-400 duration-300 group-hover:translate-y-1.5 group-hover:text-zinc-100"
+                >
+                  <path d="M12 5v14"></path>
+                  <path d="m19 12-7 7-7-7"></path>
+                </svg>
+              </Link>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+      <section className="grid grid-cols-2 mt-24" id="intro">
+        <div className="pr-8 text-4xl/[1.07] font-bold tracking-tight md:pr-16 md:text-5xl/[1.07]">
+          <span className="bg-gradient-to-br from-white to-zinc-500 bg-clip-text text-transparent">
+            A Movie? 🎬
+          </span>
+        </div>
+        <div className="col-span-1">
+          <p className="text-lg text-zinc-400 md:text-xl">
+            Saw a movie clip? We’ll find it and give you all the deets!
+          </p>
+
+          <ul className="list-disc pl-5 text-zinc-400 md:text-xl mt-4">
+            <li>
+              <strong>Details</strong>
+            </li>
+            <li>
+              <strong>Where to Watch</strong>
+            </li>
+            <li>
+              <strong>Ratings</strong>
+            </li>
+            <li>
+              <strong>Actors</strong>
+            </li>
+            <li>
+              <strong>Everything...</strong>
+            </li>
+          </ul>
+
+          <p className="text-lg text-zinc-400 md:text-xl mt-4">
+            All in one place, so you can spend less time searching and more time
+            enjoying. Grab your popcorn, we’ve got you covered! 🍿🎥
+          </p>
+        </div>
+      </section>
+
+      <section className="grid grid-cols-2 mt-24" id="meme">
+        <div className="pr-8 text-4xl/[1.07] font-bold tracking-tight md:pr-16 md:text-5xl/[1.07]">
+          <span className="bg-gradient-to-br from-white to-zinc-500 bg-clip-text text-transparent">
+            A Meme? 😆
+          </span>
+        </div>
+        <div className="col-span-1">
+          <p className="text-lg text-zinc-400 md:text-xl">
+            Found a meme? We’ll decode it and give you all the laughs!
+          </p>
+
+          <ul className="list-disc pl-5 text-zinc-400 md:text-xl mt-4">
+            <li>
+              <strong>Origin</strong>
+            </li>
+            <li>
+              <strong>Meaning</strong>
+            </li>
+            <li>
+              <strong>Popularity</strong>
+            </li>
+            <li>
+              <strong>Variations</strong>
+            </li>
+            <li>
+              <strong>Everything...</strong>
+            </li>
+          </ul>
+
+          <p className="text-lg text-zinc-400 md:text-xl mt-4">
+            All in one place, so you can spend less time searching and more time
+            laughing. Get ready to ROFL! 😂🤣
+          </p>
+        </div>
+      </section>
+
+      <section className="grid grid-cols-2 mt-24" id="music">
+        <div className="pr-8 text-4xl/[1.07] font-bold tracking-tight md:pr-16 md:text-5xl/[1.07]">
+          <span className="bg-gradient-to-br from-white to-zinc-500 bg-clip-text text-transparent">
+            A Song? 🎶
+          </span>
+        </div>
+        <div className="col-span-1">
+          <p className="text-lg text-zinc-400 md:text-xl">
+            Heard a tune? We’ll identify it and give you all the beats!
+          </p>
+
+          <ul className="list-disc pl-5 text-zinc-400 md:text-xl mt-4">
+            <li>
+              <strong>Title</strong>
+            </li>
+            <li>
+              <strong>Artist</strong>
+            </li>
+            <li>
+              <strong>Album</strong>
+            </li>
+            <li>
+              <strong>Lyrics</strong>
+            </li>
+            <li>
+              <strong>Everything...</strong>
+            </li>
+          </ul>
+
+          <p className="text-lg text-zinc-400 md:text-xl mt-4">
+            All in one place, so you can spend less time searching and more time
+            jamming. Turn up the volume! 🎵🎧
+          </p>
+        </div>
+      </section>
+
+      <section className="grid grid-cols-2 mt-24" id="anime">
+        <div className="pr-8 text-4xl/[1.07] font-bold tracking-tight md:pr-16 md:text-5xl/[1.07]">
+          <span className="bg-gradient-to-br from-white to-zinc-500 bg-clip-text text-transparent">
+            An Anime? ✨
+          </span>
+        </div>
+        <div className="col-span-1">
+          <p className="text-lg text-zinc-400 md:text-xl">
+            Spotted an anime scene? We’ll track it and give you all the details!
+          </p>
+
+          <ul className="list-disc pl-5 text-zinc-400 md:text-xl mt-4">
+            <li>
+              <strong>Title</strong>
+            </li>
+            <li>
+              <strong>Episodes</strong>
+            </li>
+            <li>
+              <strong>Characters</strong>
+            </li>
+            <li>
+              <strong>Plot</strong>
+            </li>
+            <li>
+              <strong>Everything...</strong>
+            </li>
+          </ul>
+
+          <p className="text-lg text-zinc-400 md:text-xl mt-4">
+            All in one place, so you can spend less time searching and more time
+            watching. Dive into the world of anime! 🌟📺
+          </p>
+        </div>
+      </section>
+    </>
   );
 }
