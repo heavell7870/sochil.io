@@ -28,7 +28,9 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col items-center justify-center gap-y-8">
             <div>
-              <Button>Join the waitlist</Button>
+              <a href="mailto:om@sochil.io">
+                <Button>Join the waitlist</Button>
+              </a>
             </div>
             <div className="group">
               <Link className="flex flex-col items-center gap-1" href="/#intro">

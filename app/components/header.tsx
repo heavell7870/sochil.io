@@ -27,7 +27,9 @@ export default function Header() {
           <div>Sochil</div>
         </div>
         <div className="items-center gap-4 w-auto md:w-1/4 justify-end md:flex hidden">
-          <Button>Join the waitlist</Button>
+          <a href="mailto:om@sochil.io">
+            <Button>Join the waitlist</Button>
+          </a>
         </div>
       </nav>
     </header>

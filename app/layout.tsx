@@ -5,8 +5,8 @@ import { ubuntu } from "./constant";
 import Footer from "./components/footer";
 
 export const metadata: Metadata = {
-  title: "Glamsfyt International",
-  description: "Glamsfyt International",
+  title: "Sochil.io",
+  description: "Sochil.io",
 };
 
 export default function RootLayout({
